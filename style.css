@@ -1,0 +1,167 @@
+body {
+        background-color: #0f1b2e;
+        color:#ffffff;
+        font-family: sans-serif;
+        text-align:center;
+    }
+    h1 {
+        font-size: 64px;
+        color: #f0d58a;
+    }
+
+.noren {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    position: relative; /* 棒の位置の基準にする */
+    width: fit-content; /* 中身の幅にぴったり縮める */
+    margin: 0 auto;     /* ページの真ん中に置く */
+}
+
+.panel {
+    background-color: #1C3254;
+    color: #f0d58a;
+    font-size: 56px;
+    width: 100px;
+    height: 260px;
+    padding-top: 24px;
+    writing-mode: vertical-rl;
+    display: flex;
+    align-items: center;
+}
+.hero {
+    padding: 40px 16px 56px;
+}
+.moon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f0d58a;
+    margin: 0 auto 32px;
+    box-shadow: 0 0 30px 6px rgba(240,213,138,0.4);
+}
+.catch {
+    font-size: 20px;
+    margin: 32px 0 24px;
+}
+.btn {
+    display: inline-block;
+    background-color: #f0d58a;
+    color: #1d1708;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 30px;
+    border-radius: 999px;
+}
+.menu {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 40px 16px;
+    text-align: left;
+}
+.menu h2 {
+    border-left: 6px solid #f0d58a;
+    padding-left: 16px;
+}
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #2c3c55;
+}
+.item h3 {
+    font-size: 20px;
+    margin: 0;
+}
+.price {
+    color: #f0d58a;
+    font-weight: bold;
+}
+.sub {
+    margin: 32px 0 12px;
+    font-size: 18px;
+    color: #f0d58a;
+}
+.toppings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.toppings li {
+    border: 1px solid #2c3c55;
+    border-radius: 999px;
+    padding: 4px 16px;
+    font-size: 14px;
+}
+.chuka {
+    background-color: #1c3254;
+}
+.chuka .item {
+    border-bottom-color: #3a5078;
+}
+#info h3 {
+    font-size: 16px;
+    color: #f0d58a;
+}
+html {
+    scroll-behavior: smooth;
+}
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #2c3e66; /* 藍色のライン */
+
+}
+.footer-logo {
+    font-size: 24px;
+    letter-spacing: 0.3em;
+}
+
+.footer-copy {
+    font-size: 12px;
+    opacity: 0.6;
+}
+.price {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.panel {
+    transform-origin: top center; /* 上を固定して揺らす */
+    animation: sway 3s ease-in-out infinite;
+}
+
+.panel:nth-child(2) {
+    animation-delay: 0.4s; /* 「空」を少し遅らせる */
+}
+
+@keyframes sway {
+    0%, 100% { transform: skewX(0deg); }
+    25% { transform: skewX(3deg); }
+    75% { transform: skewX(-3deg); }
+}
+
+.noren::before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: -16px;
+    right: -16px;
+    height: 10px;
+    background-color: #6b4423; /* 茶色 */
+    border-radius: 999px; /* 橋を丸く */
+}

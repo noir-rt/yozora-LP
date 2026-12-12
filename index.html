@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>家系ラーメン 夜空</title>   
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+    <body>
+        <header class="hero">
+            <div class="moon"></div>
+            <div class="noren">
+                <div class="panel">夜</div>
+                <div class="panel">空</div>
+            </div>
+        <p class="catch">豚骨をじっくり炊いた、こってりの一杯。</p>
+        <a class="btn" href="#info">営業時間を見る</a>
+        </header>
+        <main>
+            <section class="menu">
+                <h2>家系ラーメン</h2>
+                <div class="item">
+                    <h3>夜空ラーメン（醤油豚骨）</h3>
+                    <span class="price">980円</span>
+                </div>
+                <div class="item">
+                    <h3>塩豚骨ラーメン</h3>
+                    <span class="price">980円</span>
+                </div>
+                <h3 class="sub">トッピング</h3>
+                <ul class="toppings">
+                    <li>味玉 120円</li>
+                    <li>のり増し（３枚） 100円</li>
+                    <li>ほうれん草増し 100円</li>
+                    <li>チャーシュー増し（２枚 ）200円</li>
+                    <li>辛ねぎ 150円</li>    
+                </ul>
+            </section>
+
+        <section class="chuka">
+            <div class="menu">
+                <h2>もうひとつの夜空</h2>
+                <p>家系のほかに、シンプルな中華そばもあるよ。</p>
+                <div class="item">
+                    <h3>中華そば（醤油）</h3>
+                    <span class="price">850円</span>
+                </div>
+                <div class="item">
+                    <h3>中華そば（塩）</h3>
+                    <span class="price">850円</span>
+                </div>
+                <div class="item">
+                    <h3>中華そば（味噌）</h3>
+                    <span class="price">900円</span>
+                </div>
+            </div>
+        </section>
+        <section class="menu" id="info">
+            <h2>店舗情報</h2>
+            <div class="item">
+                <h3>営業時間</h3>
+                <span>18:00～翌2：00</span>
+                </div>
+                <div class="item">
+                    <h3>定休日</h3>
+                    <span>毎週水曜日</span>    
+                </div>
+                <div class="item">
+                    <h3>住所</h3>
+                    <span>○○県○○市○○町1-2-3</span>
+                    </div>
+                    <div class="item">
+                        <h3>席数</h3>
+                        <span>カウンター10席</span>
+            </div>
+        </section>
+        </main>
+        <footer class="footer">
+            <p class="footer-logo">夜空</p>
+            <p class="footer-copy">&copy; 2026 夜空</p>
+        </footer>
+        <script>
+            const fadeObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('show');
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, {rootMargin: '0px 0px -50px 0px'});
+
+            document.querySelectorAll('section').forEach((el) => {
+                el.classList.add('fade');
+                fadeObserver.observe(el);
+            });
+        </script>
+    </body>
+</html>
