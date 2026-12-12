@@ -3,7 +3,7 @@
 家系が売りのラーメン店「夜空」ランディングページ（架空の店舗）です。
 
 ## 🔗公開URL
-https://noir-rt.github.io/yozora-LP/#info
+https://noir-rt.github.io/yozora-LP/
 
 ## 💻使った技術
 - HTML / CSS / JavaScript
